@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**90 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**91 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-11-30 · NVIDIA** — [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](articles/2026-11/ed60d4891512b20520fab4ea.md)
 - **2026-11-26 · n8n** — [AI Test Case Generation for Production QA Pipelines](articles/2026-11/a2b31280b1a18e2b79937a05.md)
 - **2026-11-26 · Hugging Face** — [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](articles/2026-11/3d2697b636d74b834fc0e734.md)
 - **2026-11-26 · Hugging Face** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](articles/2026-11/819f2bb8e324e5e7f3ab174f.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-19 · NVIDIA** — [Build Tool-Calling Parsers in Rust with AI Agents](articles/2026-11/2d01b6350c2d3fb2cb0f094e.md)
 - **2026-11-19 · Google Developers** — [Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs](articles/2026-11/e6f9d601449ae6856b74bcb7.md)
 - **2026-11-19 · Google Developers** — [Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText](articles/2026-11/ddc3aaf2a01e995425ca8f4d.md)
-- **2026-11-18 · Hugging Face** — [Why your fine-tuning job takes longer than the FLOPs say](articles/2026-11/e55c8f2df06c07ffc92b5ea2.md)
 
 <!-- articles:end -->
 
