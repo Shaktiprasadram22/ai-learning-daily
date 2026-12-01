@@ -1394,5 +1394,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-11/af6f245f558be2b215048462.md",
     "automated": true
+  },
+  {
+    "id": "2e598992e77a1b9f2b8c981f",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "source": "Google AI",
+    "published_at": "2026-11-30T15:00:00Z",
+    "added_at": "2026-12-01T04:31:06Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-11/2e598992e77a1b9f2b8c981f.md",
+    "automated": true
   }
 ]
