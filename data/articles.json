@@ -1409,5 +1409,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-11/2e598992e77a1b9f2b8c981f.md",
     "automated": true
+  },
+  {
+    "id": "c342853d324ffd162b14ad2e",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI",
+    "published_at": "2026-11-30T08:00:00Z",
+    "added_at": "2026-12-01T04:31:06Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-11/c342853d324ffd162b14ad2e.md",
+    "automated": true
   }
 ]

@@ -6,11 +6,12 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**93 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**94 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-11-30 · NVIDIA** — [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](articles/2026-11/ed60d4891512b20520fab4ea.md)
 - **2026-11-30 · Google AI** — [How agents are reshaping software engineering](articles/2026-11/af6f245f558be2b215048462.md)
 - **2026-11-30 · Google AI** — [We're rolling out a new model training control for Search Services History.](articles/2026-11/2e598992e77a1b9f2b8c981f.md)
+- **2026-11-30 · OpenAI** — [Netomi unlocks the agentic web for the enterprise](articles/2026-11/c342853d324ffd162b14ad2e.md)
 - **2026-11-26 · n8n** — [AI Test Case Generation for Production QA Pipelines](articles/2026-11/a2b31280b1a18e2b79937a05.md)
 - **2026-11-26 · Hugging Face** — [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](articles/2026-11/3d2697b636d74b834fc0e734.md)
 - **2026-11-26 · Hugging Face** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](articles/2026-11/819f2bb8e324e5e7f3ab174f.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-20 · Google Developers** — [Agent Anomaly Detection: Safeguarding agents across other clouds](articles/2026-11/18462794d5c944865ca3c5f0.md)
 - **2026-11-19 · NVIDIA** — [Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo](articles/2026-11/fdf247289ced7fca8c814c4b.md)
 - **2026-11-19 · Google AI** — [Introducing Tool Retrieval in the Gemini API](articles/2026-11/056cf0b58a3dbace68332c5e.md)
-- **2026-11-19 · NVIDIA** — [Build Tool-Calling Parsers in Rust with AI Agents](articles/2026-11/2d01b6350c2d3fb2cb0f094e.md)
 
 <!-- articles:end -->
 
