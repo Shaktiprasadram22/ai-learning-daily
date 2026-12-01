@@ -1379,5 +1379,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-11/ed60d4891512b20520fab4ea.md",
     "automated": true
+  },
+  {
+    "id": "af6f245f558be2b215048462",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "source": "Google AI",
+    "published_at": "2026-11-30T17:00:00Z",
+    "added_at": "2026-12-01T04:31:06Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-11/af6f245f558be2b215048462.md",
+    "automated": true
   }
 ]
