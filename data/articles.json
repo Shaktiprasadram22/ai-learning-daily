@@ -1456,5 +1456,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/d6f9aa998252f104c03f9621.md",
     "automated": true
+  },
+  {
+    "id": "49f1c76ba4385c2802b690a3",
+    "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+    "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+    "source": "NVIDIA",
+    "published_at": "2026-12-01T19:00:00Z",
+    "added_at": "2026-12-02T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/49f1c76ba4385c2802b690a3.md",
+    "automated": true
   }
 ]
