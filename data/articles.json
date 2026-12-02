@@ -1424,5 +1424,21 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-11/c342853d324ffd162b14ad2e.md",
     "automated": true
+  },
+  {
+    "id": "068f78636796e5b6ebeb2c33",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "source": "NVIDIA",
+    "published_at": "2026-12-01T19:58:05Z",
+    "added_at": "2026-12-02T04:31:07Z",
+    "topics": [
+      "build",
+      "latency"
+    ],
+    "excerpt": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/068f78636796e5b6ebeb2c33.md",
+    "automated": true
   }
 ]
