@@ -1440,5 +1440,21 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/068f78636796e5b6ebeb2c33.md",
     "automated": true
+  },
+  {
+    "id": "d6f9aa998252f104c03f9621",
+    "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+    "source": "NVIDIA",
+    "published_at": "2026-12-01T19:40:00Z",
+    "added_at": "2026-12-02T04:31:07Z",
+    "topics": [
+      "build",
+      "latency"
+    ],
+    "excerpt": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/d6f9aa998252f104c03f9621.md",
+    "automated": true
   }
 ]
