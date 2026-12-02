@@ -1486,5 +1486,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/4429878c784dc5cc2cd1ea66.md",
     "automated": true
+  },
+  {
+    "id": "da465654f057a680250fa5a1",
+    "title": "How we sped up product research 4x with our own n8n agent",
+    "url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent",
+    "source": "n8n",
+    "published_at": "2026-12-01T08:48:00Z",
+    "added_at": "2026-12-02T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "n8n’s Rob Squires explains how he built “Darwin”, to turn our scattered customer insights into a shared research brain",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/da465654f057a680250fa5a1.md",
+    "automated": true
   }
 ]
