@@ -6,11 +6,12 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**97 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**98 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-01 · NVIDIA** — [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](articles/2026-12/068f78636796e5b6ebeb2c33.md)
 - **2026-12-01 · NVIDIA** — [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](articles/2026-12/d6f9aa998252f104c03f9621.md)
 - **2026-12-01 · NVIDIA** — [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](articles/2026-12/49f1c76ba4385c2802b690a3.md)
+- **2026-12-01 · Hugging Face** — [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](articles/2026-12/4429878c784dc5cc2cd1ea66.md)
 - **2026-11-30 · NVIDIA** — [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](articles/2026-11/ed60d4891512b20520fab4ea.md)
 - **2026-11-30 · Google AI** — [How agents are reshaping software engineering](articles/2026-11/af6f245f558be2b215048462.md)
 - **2026-11-30 · Google AI** — [We're rolling out a new model training control for Search Services History.](articles/2026-11/2e598992e77a1b9f2b8c981f.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-20 · OpenAI** — [Can AI help scientists identify promising drug candidates?](articles/2026-11/c1a2af93db54bfcf7c217cb7.md)
 - **2026-11-20 · Google Developers** — [How to securely connect internal Cloud Run MCP servers to Gemini Enterprise](articles/2026-11/bc55ae1ae5897f87c15f207c.md)
 - **2026-11-20 · OpenAI** — [Hebbia sees improvements in financial research with GPT-6 Astra](articles/2026-11/8145fefb47ff1ca9fa5560e6.md)
-- **2026-11-20 · Google Developers** — [How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI](articles/2026-11/1dcdfb995f83a35a1a02115c.md)
 
 <!-- articles:end -->
 

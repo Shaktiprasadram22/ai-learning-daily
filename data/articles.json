@@ -1471,5 +1471,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/49f1c76ba4385c2802b690a3.md",
     "automated": true
+  },
+  {
+    "id": "4429878c784dc5cc2cd1ea66",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "source": "Hugging Face",
+    "published_at": "2026-12-01T15:56:55Z",
+    "added_at": "2026-12-02T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/4429878c784dc5cc2cd1ea66.md",
+    "automated": true
   }
 ]
