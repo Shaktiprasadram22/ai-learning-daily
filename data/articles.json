@@ -1576,5 +1576,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/c304407594bd76da7368ceae.md",
     "automated": true
+  },
+  {
+    "id": "b0b0d8a03e09294cc39e6c1f",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "source": "OpenAI",
+    "published_at": "2026-12-02T00:00:00Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/b0b0d8a03e09294cc39e6c1f.md",
+    "automated": true
   }
 ]
