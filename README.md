@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**105 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**106 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-02 · OpenAI** — [The demand for frontier intelligence](articles/2026-12/b29cd02dde08de0185ebe863.md)
 - **2026-12-02 · n8n** — [AI Agent Lifecycle Management for Production Workflows](articles/2026-12/e30374b655b5d88cc58471cc.md)
@@ -14,6 +14,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-02 · Hugging Face** — [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](articles/2026-12/b63be8ae138dbd99f726b2ad.md)
 - **2026-12-02 · NVIDIA** — [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](articles/2026-12/c304407594bd76da7368ceae.md)
 - **2026-12-02 · OpenAI** — [Momentic builds software tests that adapt as products change](articles/2026-12/b0b0d8a03e09294cc39e6c1f.md)
+- **2026-12-02 · OpenAI** — [How GoDaddy brings OpenAI Daybreak into everyday security work](articles/2026-12/29451cfad35c65c6713a33b4.md)
 - **2026-12-01 · NVIDIA** — [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](articles/2026-12/068f78636796e5b6ebeb2c33.md)
 - **2026-12-01 · NVIDIA** — [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](articles/2026-12/d6f9aa998252f104c03f9621.md)
 - **2026-12-01 · NVIDIA** — [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](articles/2026-12/49f1c76ba4385c2802b690a3.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-24 · OpenAI** — [GPT-6 models demonstrate intrinsic protein-design capabilities](articles/2026-11/ac2f786b30f6d45772c42167.md)
 - **2026-11-24 · OpenAI** — [Clay helps sales teams win with Codex and ChatGPT](articles/2026-11/a3c9028eefd69cfd15ff27f4.md)
 - **2026-11-24 · OpenAI** — [How iFood scales coding agents across 15,000 repositories](articles/2026-11/89a905d5eae9fa3ef5a8af6c.md)
-- **2026-11-23 · OpenAI** — [Richpanel helps companies automate 50% of support in 30 days](articles/2026-11/1259b534687dd8b3171199ff.md)
 
 <!-- articles:end -->
 

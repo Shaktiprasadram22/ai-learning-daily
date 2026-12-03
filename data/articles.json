@@ -1591,5 +1591,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/b0b0d8a03e09294cc39e6c1f.md",
     "automated": true
+  },
+  {
+    "id": "29451cfad35c65c6713a33b4",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "source": "OpenAI",
+    "published_at": "2026-12-02T00:00:00Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/29451cfad35c65c6713a33b4.md",
+    "automated": true
   }
 ]
