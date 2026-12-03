@@ -1546,5 +1546,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/426b2ea044c20ce176c8f988.md",
     "automated": true
+  },
+  {
+    "id": "b63be8ae138dbd99f726b2ad",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "Hugging Face",
+    "published_at": "2026-12-02T15:59:23Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/b63be8ae138dbd99f726b2ad.md",
+    "automated": true
   }
 ]
