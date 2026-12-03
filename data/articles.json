@@ -1516,5 +1516,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/b29cd02dde08de0185ebe863.md",
     "automated": true
+  },
+  {
+    "id": "e30374b655b5d88cc58471cc",
+    "title": "AI Agent Lifecycle Management for Production Workflows",
+    "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows",
+    "source": "n8n",
+    "published_at": "2026-12-02T16:31:48Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "AI agent lifecycle management helps you catch failures before users do. Learn how to test agent behavior and keep production workflows on track.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/e30374b655b5d88cc58471cc.md",
+    "automated": true
   }
 ]
