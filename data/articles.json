@@ -1531,5 +1531,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/e30374b655b5d88cc58471cc.md",
     "automated": true
+  },
+  {
+    "id": "426b2ea044c20ce176c8f988",
+    "title": "Skills over MCP support in n8n",
+    "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n",
+    "source": "n8n",
+    "published_at": "2026-12-02T16:30:00Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "If you've built up a set of agent skills, you'll know the pain. Every client wants its own copy. A folder for one, an upload …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/426b2ea044c20ce176c8f988.md",
+    "automated": true
   }
 ]
