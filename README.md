@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**99 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**100 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-02 · OpenAI** — [The demand for frontier intelligence](articles/2026-12/b29cd02dde08de0185ebe863.md)
 - **2026-12-01 · NVIDIA** — [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](articles/2026-12/068f78636796e5b6ebeb2c33.md)
 - **2026-12-01 · NVIDIA** — [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](articles/2026-12/d6f9aa998252f104c03f9621.md)
 - **2026-12-01 · NVIDIA** — [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](articles/2026-12/49f1c76ba4385c2802b690a3.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-22 · OpenAI** — [Perplexity and Intelligence](articles/2026-11/1a10f1676d46fc01a909d8ea.md)
 - **2026-11-20 · OpenAI** — [Combatting adversarial distillation](articles/2026-11/7ad44f990f0c53ef2e2a5377.md)
 - **2026-11-20 · OpenAI** — [Can AI help scientists identify promising drug candidates?](articles/2026-11/c1a2af93db54bfcf7c217cb7.md)
-- **2026-11-20 · Google Developers** — [How to securely connect internal Cloud Run MCP servers to Gemini Enterprise](articles/2026-11/bc55ae1ae5897f87c15f207c.md)
 
 <!-- articles:end -->
 

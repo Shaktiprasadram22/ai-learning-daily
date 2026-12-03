@@ -1501,5 +1501,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/da465654f057a680250fa5a1.md",
     "automated": true
+  },
+  {
+    "id": "b29cd02dde08de0185ebe863",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI",
+    "published_at": "2026-12-02T20:00:00Z",
+    "added_at": "2026-12-03T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/b29cd02dde08de0185ebe863.md",
+    "automated": true
   }
 ]
