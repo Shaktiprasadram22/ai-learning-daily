@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**110 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**111 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-03 · n8n** — [LLM Evaluation: What To Measure, How To Score, and When To Automate](articles/2026-12/1375a96c7e00f04f50321f2a.md)
 - **2026-12-03 · Google AI** — [Introducing mid-conversation instructions in the Gemini API](articles/2026-12/4346a676d698d15a2edc9f10.md)
@@ -28,6 +28,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-30 · Google AI** — [How agents are reshaping software engineering](articles/2026-11/af6f245f558be2b215048462.md)
 - **2026-11-30 · Google AI** — [We're rolling out a new model training control for Search Services History.](articles/2026-11/2e598992e77a1b9f2b8c981f.md)
 - **2026-11-30 · OpenAI** — [Netomi unlocks the agentic web for the enterprise](articles/2026-11/c342853d324ffd162b14ad2e.md)
+- **2026-11-28 · Hugging Face** — [Evaluating agents entirely on the Hub](articles/2026-11/edaed740a369273314dc42e4.md)
 - **2026-11-26 · n8n** — [AI Test Case Generation for Production QA Pipelines](articles/2026-11/a2b31280b1a18e2b79937a05.md)
 - **2026-11-26 · Hugging Face** — [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](articles/2026-11/3d2697b636d74b834fc0e734.md)
 - **2026-11-26 · Hugging Face** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](articles/2026-11/819f2bb8e324e5e7f3ab174f.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-25 · Cloudflare** — [Introducing Search for Agents](articles/2026-11/48919c55052d9c9281a8daf6.md)
 - **2026-11-25 · Hugging Face** — [An Indic Voice Agent with CUGA](articles/2026-11/0077e07924e43bf73f6b214e.md)
 - **2026-11-25 · Hugging Face** — [Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000](articles/2026-11/df3be113c8aed13fbadf7f5f.md)
-- **2026-11-25 · Anthropic / Claude** — [Migrating our Messages API to Rust](articles/2026-11/de4847a7cbcabb96041b9338.md)
 
 <!-- articles:end -->
 

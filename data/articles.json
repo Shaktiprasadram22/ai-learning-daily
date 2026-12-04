@@ -1668,5 +1668,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/94a5ae381b61849800d72d65.md",
     "automated": true
+  },
+  {
+    "id": "edaed740a369273314dc42e4",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "Hugging Face",
+    "published_at": "2026-11-28T00:00:00Z",
+    "added_at": "2026-12-04T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-11/edaed740a369273314dc42e4.md",
+    "automated": true
   }
 ]
