@@ -1653,5 +1653,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/f72d1d409366001528230d61.md",
     "automated": true
+  },
+  {
+    "id": "94a5ae381b61849800d72d65",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
+    "source": "Google Developers",
+    "published_at": "2026-12-03T00:00:00Z",
+    "added_at": "2026-12-04T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/94a5ae381b61849800d72d65.md",
+    "automated": true
   }
 ]
