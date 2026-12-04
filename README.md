@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**106 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**107 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-03 · n8n** — [LLM Evaluation: What To Measure, How To Score, and When To Automate](articles/2026-12/1375a96c7e00f04f50321f2a.md)
 - **2026-12-02 · OpenAI** — [The demand for frontier intelligence](articles/2026-12/b29cd02dde08de0185ebe863.md)
 - **2026-12-02 · n8n** — [AI Agent Lifecycle Management for Production Workflows](articles/2026-12/e30374b655b5d88cc58471cc.md)
 - **2026-12-02 · n8n** — [Skills over MCP support in n8n](articles/2026-12/426b2ea044c20ce176c8f988.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-24 · n8n** — [Production AI Playbook: Audit &amp; trace for AI agents](articles/2026-11/99c35c1258d2ddc6e299fee8.md)
 - **2026-11-24 · OpenAI** — [GPT-6 models demonstrate intrinsic protein-design capabilities](articles/2026-11/ac2f786b30f6d45772c42167.md)
 - **2026-11-24 · OpenAI** — [Clay helps sales teams win with Codex and ChatGPT](articles/2026-11/a3c9028eefd69cfd15ff27f4.md)
-- **2026-11-24 · OpenAI** — [How iFood scales coding agents across 15,000 repositories](articles/2026-11/89a905d5eae9fa3ef5a8af6c.md)
 
 <!-- articles:end -->
 

@@ -1606,5 +1606,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/29451cfad35c65c6713a33b4.md",
     "automated": true
+  },
+  {
+    "id": "1375a96c7e00f04f50321f2a",
+    "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+    "url": "https://blog.n8n.io/llm-evaluation",
+    "source": "n8n",
+    "published_at": "2026-12-03T21:46:10Z",
+    "added_at": "2026-12-04T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/1375a96c7e00f04f50321f2a.md",
+    "automated": true
   }
 ]
