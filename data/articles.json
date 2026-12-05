@@ -1699,5 +1699,21 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/173dc41b4f6961ff07ddb7d3.md",
     "automated": true
+  },
+  {
+    "id": "d468bc9f4b51526f7b6b64a2",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+    "source": "NVIDIA",
+    "published_at": "2026-12-04T16:00:00Z",
+    "added_at": "2026-12-05T04:31:08Z",
+    "topics": [
+      "build",
+      "cost"
+    ],
+    "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them …",
+    "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
+    "path": "articles/2026-12/d468bc9f4b51526f7b6b64a2.md",
+    "automated": true
   }
 ]
