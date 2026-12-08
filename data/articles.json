@@ -1761,5 +1761,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/cc0676b033594f75df681dc0.md",
     "automated": true
+  },
+  {
+    "id": "22a8a23a1477a19673bbabf0",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
+    "source": "Google Developers",
+    "published_at": "2026-12-07T00:00:00Z",
+    "added_at": "2026-12-08T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/22a8a23a1477a19673bbabf0.md",
+    "automated": true
   }
 ]
