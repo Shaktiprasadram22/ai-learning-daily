@@ -1715,5 +1715,21 @@
     "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
     "path": "articles/2026-12/d468bc9f4b51526f7b6b64a2.md",
     "automated": true
+  },
+  {
+    "id": "563e27059d7b61e72dad13c9",
+    "title": "Easy today, costly tomorrow. The risk in how you’re using AI agents.",
+    "url": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow",
+    "source": "n8n",
+    "published_at": "2026-12-07T18:30:23Z",
+    "added_at": "2026-12-08T04:31:08Z",
+    "topics": [
+      "build",
+      "cost"
+    ],
+    "excerpt": "Repeatable, reliable processes require a different approach.",
+    "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
+    "path": "articles/2026-12/563e27059d7b61e72dad13c9.md",
+    "automated": true
   }
 ]

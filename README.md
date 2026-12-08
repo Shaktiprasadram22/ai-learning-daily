@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**113 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**114 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 - **2026-12-04 · NVIDIA** — [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](articles/2026-12/173dc41b4f6961ff07ddb7d3.md)
 - **2026-12-04 · NVIDIA** — [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](articles/2026-12/d468bc9f4b51526f7b6b64a2.md)
 - **2026-12-03 · n8n** — [LLM Evaluation: What To Measure, How To Score, and When To Automate](articles/2026-12/1375a96c7e00f04f50321f2a.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-25 · NVIDIA** — [How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling](articles/2026-11/f09aeb2897d181487b1d95ea.md)
 - **2026-11-25 · Hugging Face** — [Where scientists draw the line on AI agents](articles/2026-11/88bd06d7e0e9b82f43a3c7b4.md)
 - **2026-11-25 · Google Research** — [Verifiable Social Reasoning for LLM Assistants](articles/2026-11/5b91da256f36ad75ae2cc88f.md)
-- **2026-11-25 · Cloudflare** — [Introducing Search for Agents](articles/2026-11/48919c55052d9c9281a8daf6.md)
 
 <!-- articles:end -->
 
