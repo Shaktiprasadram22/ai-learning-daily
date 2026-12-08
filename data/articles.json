@@ -1731,5 +1731,20 @@
     "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
     "path": "articles/2026-12/563e27059d7b61e72dad13c9.md",
     "automated": true
+  },
+  {
+    "id": "05b781c3a5702fa46acfa41b",
+    "title": "Skill Sync in n8n",
+    "url": "https://blog.n8n.io/skill-sync-in-n8n",
+    "source": "n8n",
+    "published_at": "2026-12-07T18:30:00Z",
+    "added_at": "2026-12-08T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/05b781c3a5702fa46acfa41b.md",
+    "automated": true
   }
 ]
