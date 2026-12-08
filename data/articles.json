@@ -1746,5 +1746,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/05b781c3a5702fa46acfa41b.md",
     "automated": true
+  },
+  {
+    "id": "cc0676b033594f75df681dc0",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "source": "Google AI",
+    "published_at": "2026-12-07T18:00:00Z",
+    "added_at": "2026-12-08T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/cc0676b033594f75df681dc0.md",
+    "automated": true
   }
 ]
