@@ -1791,5 +1791,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/4816f202c85eefc0393d95a3.md",
     "automated": true
+  },
+  {
+    "id": "4be7f359805b1b5a3fd25897",
+    "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+    "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+    "source": "NVIDIA",
+    "published_at": "2026-12-08T18:23:01Z",
+    "added_at": "2026-12-09T04:31:18Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/4be7f359805b1b5a3fd25897.md",
+    "automated": true
   }
 ]
