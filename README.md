@@ -6,13 +6,14 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**122 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**123 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
 - **2026-12-08 · NVIDIA** — [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](articles/2026-12/4be7f359805b1b5a3fd25897.md)
 - **2026-12-08 · NVIDIA** — [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](articles/2026-12/515ad748ff1bd072b28fd10c.md)
 - **2026-12-08 · n8n** — [What 1.7million builders taught us about automation at work in 2026](articles/2026-12/7d34a2c48b868a0557357ce5.md)
 - **2026-12-08 · Google Developers** — [Securing machine-to-machine access to Gemini Enterprise agents](articles/2026-12/dfe129b34b8ed9667f20ed41.md)
+- **2026-12-08 · Google Developers** — [Bringing Health AI to the Edge with MedGemma 2](articles/2026-12/48d10538be47eb56d0dac37c.md)
 - **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 - **2026-12-07 · n8n** — [Skill Sync in n8n](articles/2026-12/05b781c3a5702fa46acfa41b.md)
 - **2026-12-07 · Google AI** — [Join Google and Kaggle’s new AI Evaluation Intensive](articles/2026-12/cc0676b033594f75df681dc0.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-01 · n8n** — [How we sped up product research 4x with our own n8n agent](articles/2026-12/da465654f057a680250fa5a1.md)
 - **2026-11-30 · NVIDIA** — [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](articles/2026-11/ed60d4891512b20520fab4ea.md)
 - **2026-11-30 · Google AI** — [How agents are reshaping software engineering](articles/2026-11/af6f245f558be2b215048462.md)
-- **2026-11-30 · Google AI** — [We're rolling out a new model training control for Search Services History.](articles/2026-11/2e598992e77a1b9f2b8c981f.md)
 
 <!-- articles:end -->
 
