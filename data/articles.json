@@ -1837,5 +1837,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/7d34a2c48b868a0557357ce5.md",
     "automated": true
+  },
+  {
+    "id": "dfe129b34b8ed9667f20ed41",
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
+    "source": "Google Developers",
+    "published_at": "2026-12-08T00:00:00Z",
+    "added_at": "2026-12-09T04:31:18Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/dfe129b34b8ed9667f20ed41.md",
+    "automated": true
   }
 ]
