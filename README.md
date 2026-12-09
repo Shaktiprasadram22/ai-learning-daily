@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**117 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**118 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
 - **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 - **2026-12-07 · n8n** — [Skill Sync in n8n](articles/2026-12/05b781c3a5702fa46acfa41b.md)
 - **2026-12-07 · Google AI** — [Join Google and Kaggle’s new AI Evaluation Intensive](articles/2026-12/cc0676b033594f75df681dc0.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-28 · Hugging Face** — [Evaluating agents entirely on the Hub](articles/2026-11/edaed740a369273314dc42e4.md)
 - **2026-11-26 · n8n** — [AI Test Case Generation for Production QA Pipelines](articles/2026-11/a2b31280b1a18e2b79937a05.md)
 - **2026-11-26 · Hugging Face** — [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](articles/2026-11/3d2697b636d74b834fc0e734.md)
-- **2026-11-26 · Hugging Face** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](articles/2026-11/819f2bb8e324e5e7f3ab174f.md)
 
 <!-- articles:end -->
 

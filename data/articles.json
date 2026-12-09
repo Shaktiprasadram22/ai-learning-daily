@@ -1776,5 +1776,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/22a8a23a1477a19673bbabf0.md",
     "automated": true
+  },
+  {
+    "id": "4816f202c85eefc0393d95a3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "source": "Hugging Face",
+    "published_at": "2026-12-08T20:06:21Z",
+    "added_at": "2026-12-09T04:31:18Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/4816f202c85eefc0393d95a3.md",
+    "automated": true
   }
 ]
