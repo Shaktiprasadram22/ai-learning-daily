@@ -6,10 +6,11 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**119 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**120 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
 - **2026-12-08 · NVIDIA** — [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](articles/2026-12/4be7f359805b1b5a3fd25897.md)
+- **2026-12-08 · NVIDIA** — [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](articles/2026-12/515ad748ff1bd072b28fd10c.md)
 - **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 - **2026-12-07 · n8n** — [Skill Sync in n8n](articles/2026-12/05b781c3a5702fa46acfa41b.md)
 - **2026-12-07 · Google AI** — [Join Google and Kaggle’s new AI Evaluation Intensive](articles/2026-12/cc0676b033594f75df681dc0.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-11-30 · Google AI** — [We're rolling out a new model training control for Search Services History.](articles/2026-11/2e598992e77a1b9f2b8c981f.md)
 - **2026-11-30 · OpenAI** — [Netomi unlocks the agentic web for the enterprise](articles/2026-11/c342853d324ffd162b14ad2e.md)
 - **2026-11-28 · Hugging Face** — [Evaluating agents entirely on the Hub](articles/2026-11/edaed740a369273314dc42e4.md)
-- **2026-11-26 · n8n** — [AI Test Case Generation for Production QA Pipelines](articles/2026-11/a2b31280b1a18e2b79937a05.md)
 
 <!-- articles:end -->
 

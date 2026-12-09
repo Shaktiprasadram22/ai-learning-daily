@@ -1806,5 +1806,21 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/4be7f359805b1b5a3fd25897.md",
     "automated": true
+  },
+  {
+    "id": "515ad748ff1bd072b28fd10c",
+    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+    "source": "NVIDIA",
+    "published_at": "2026-12-08T15:33:42Z",
+    "added_at": "2026-12-09T04:31:18Z",
+    "topics": [
+      "build",
+      "latency"
+    ],
+    "excerpt": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/515ad748ff1bd072b28fd10c.md",
+    "automated": true
   }
 ]
