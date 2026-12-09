@@ -1822,5 +1822,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/515ad748ff1bd072b28fd10c.md",
     "automated": true
+  },
+  {
+    "id": "7d34a2c48b868a0557357ce5",
+    "title": "What 1.7million builders taught us about automation at work in 2026",
+    "url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026",
+    "source": "n8n",
+    "published_at": "2026-12-08T08:24:50Z",
+    "added_at": "2026-12-09T04:31:18Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "n8n 2026 year in review: AI, agents and community at work",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/7d34a2c48b868a0557357ce5.md",
+    "automated": true
   }
 ]
