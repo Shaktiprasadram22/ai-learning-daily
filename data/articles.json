@@ -1867,5 +1867,20 @@
     "practice": "Compare a smaller or quantized model on your evaluation prompts; record quality, memory, and cost.",
     "path": "articles/2026-12/48d10538be47eb56d0dac37c.md",
     "automated": true
+  },
+  {
+    "id": "e472e806ce2378d49626034f",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "source": "Google AI",
+    "published_at": "2026-12-09T22:30:00Z",
+    "added_at": "2026-12-10T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/e472e806ce2378d49626034f.md",
+    "automated": true
   }
 ]

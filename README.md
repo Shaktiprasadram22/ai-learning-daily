@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**123 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**124 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 - **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
 - **2026-12-08 · NVIDIA** — [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](articles/2026-12/4be7f359805b1b5a3fd25897.md)
 - **2026-12-08 · NVIDIA** — [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](articles/2026-12/515ad748ff1bd072b28fd10c.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-01 · Hugging Face** — [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](articles/2026-12/4429878c784dc5cc2cd1ea66.md)
 - **2026-12-01 · n8n** — [How we sped up product research 4x with our own n8n agent](articles/2026-12/da465654f057a680250fa5a1.md)
 - **2026-11-30 · NVIDIA** — [Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](articles/2026-11/ed60d4891512b20520fab4ea.md)
-- **2026-11-30 · Google AI** — [How agents are reshaping software engineering](articles/2026-11/af6f245f558be2b215048462.md)
 
 <!-- articles:end -->
 
