@@ -1927,5 +1927,21 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/39b148bd8d8c41677030d35e.md",
     "automated": true
+  },
+  {
+    "id": "11485689ae88f293b4488183",
+    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+    "source": "Google Developers",
+    "published_at": "2026-12-09T00:00:00Z",
+    "added_at": "2026-12-10T04:31:08Z",
+    "topics": [
+      "build",
+      "cost"
+    ],
+    "excerpt": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative …",
+    "practice": "Try routing simple requests to a smaller model; compare total cost and failed-answer rates.",
+    "path": "articles/2026-12/11485689ae88f293b4488183.md",
+    "automated": true
   }
 ]
