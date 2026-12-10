@@ -1912,5 +1912,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/8e6b1c07d0ac437b58100fde.md",
     "automated": true
+  },
+  {
+    "id": "39b148bd8d8c41677030d35e",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "source": "Hugging Face",
+    "published_at": "2026-12-09T00:00:00Z",
+    "added_at": "2026-12-10T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/39b148bd8d8c41677030d35e.md",
+    "automated": true
   }
 ]

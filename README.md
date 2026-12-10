@@ -6,11 +6,12 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**126 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**127 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 - **2026-12-09 · Hugging Face** — [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](articles/2026-12/43db9794c5546acd7bc55447.md)
 - **2026-12-09 · OpenAI** — [How Mazda and OpenAI are rethinking automotive design with Astra](articles/2026-12/8e6b1c07d0ac437b58100fde.md)
+- **2026-12-09 · Hugging Face** — [Can Your Agent's Memory Find the Answer? Introducing recall-eval](articles/2026-12/39b148bd8d8c41677030d35e.md)
 - **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
 - **2026-12-08 · NVIDIA** — [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](articles/2026-12/4be7f359805b1b5a3fd25897.md)
 - **2026-12-08 · NVIDIA** — [Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](articles/2026-12/515ad748ff1bd072b28fd10c.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-01 · NVIDIA** — [Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX](articles/2026-12/068f78636796e5b6ebeb2c33.md)
 - **2026-12-01 · NVIDIA** — [NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents](articles/2026-12/d6f9aa998252f104c03f9621.md)
 - **2026-12-01 · NVIDIA** — [Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](articles/2026-12/49f1c76ba4385c2802b690a3.md)
-- **2026-12-01 · Hugging Face** — [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](articles/2026-12/4429878c784dc5cc2cd1ea66.md)
 
 <!-- articles:end -->
 
