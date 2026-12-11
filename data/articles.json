@@ -1943,5 +1943,20 @@
     "practice": "Try routing simple requests to a smaller model; compare total cost and failed-answer rates.",
     "path": "articles/2026-12/11485689ae88f293b4488183.md",
     "automated": true
+  },
+  {
+    "id": "aef799911ce974c41e4730b6",
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix",
+    "source": "NVIDIA",
+    "published_at": "2026-12-10T17:00:00Z",
+    "added_at": "2026-12-11T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/aef799911ce974c41e4730b6.md",
+    "automated": true
   }
 ]
