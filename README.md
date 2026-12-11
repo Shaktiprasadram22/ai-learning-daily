@@ -6,10 +6,11 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**130 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**131 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-10 · NVIDIA** — [Develop NVIDIA OptiX Applications Faster with MockOptix](articles/2026-12/aef799911ce974c41e4730b6.md)
 - **2026-12-10 · n8n** — [Build vs. Buy: An AI Agent Infrastructure Decision Guide](articles/2026-12/abdeea21faf8d450d97d842a.md)
+- **2026-12-10 · OpenAI** — [Investing in San Francisco](articles/2026-12/41662e5aecd5b067d63cb06e.md)
 - **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 - **2026-12-09 · Hugging Face** — [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](articles/2026-12/43db9794c5546acd7bc55447.md)
 - **2026-12-09 · OpenAI** — [How Mazda and OpenAI are rethinking automotive design with Astra](articles/2026-12/8e6b1c07d0ac437b58100fde.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-02 · Hugging Face** — [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](articles/2026-12/b63be8ae138dbd99f726b2ad.md)
 - **2026-12-02 · NVIDIA** — [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](articles/2026-12/c304407594bd76da7368ceae.md)
 - **2026-12-02 · OpenAI** — [Momentic builds software tests that adapt as products change](articles/2026-12/b0b0d8a03e09294cc39e6c1f.md)
-- **2026-12-02 · OpenAI** — [How GoDaddy brings OpenAI Daybreak into everyday security work](articles/2026-12/29451cfad35c65c6713a33b4.md)
 
 <!-- articles:end -->
 

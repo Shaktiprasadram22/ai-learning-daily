@@ -1973,5 +1973,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/abdeea21faf8d450d97d842a.md",
     "automated": true
+  },
+  {
+    "id": "41662e5aecd5b067d63cb06e",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "published_at": "2026-12-10T15:00:00Z",
+    "added_at": "2026-12-11T04:31:08Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco …",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/41662e5aecd5b067d63cb06e.md",
+    "automated": true
   }
 ]
