@@ -1958,5 +1958,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/aef799911ce974c41e4730b6.md",
     "automated": true
+  },
+  {
+    "id": "abdeea21faf8d450d97d842a",
+    "title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
+    "url": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide",
+    "source": "n8n",
+    "published_at": "2026-12-10T16:42:08Z",
+    "added_at": "2026-12-11T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Building versus buying AI agent infrastructure is rarely an all-or-nothing choice. See where a platform helps and where custom code earns its keep.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/abdeea21faf8d450d97d842a.md",
+    "automated": true
   }
 ]
