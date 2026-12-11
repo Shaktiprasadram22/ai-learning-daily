@@ -1988,5 +1988,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/41662e5aecd5b067d63cb06e.md",
     "automated": true
+  },
+  {
+    "id": "c862b2eec944c0fb8ba97940",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
+    "source": "Google Developers",
+    "published_at": "2026-12-10T00:00:00Z",
+    "added_at": "2026-12-11T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/c862b2eec944c0fb8ba97940.md",
+    "automated": true
   }
 ]
