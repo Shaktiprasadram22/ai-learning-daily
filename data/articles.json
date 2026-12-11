@@ -2003,5 +2003,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/c862b2eec944c0fb8ba97940.md",
     "automated": true
+  },
+  {
+    "id": "361e2de483d07cc468862547",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source": "Hugging Face",
+    "published_at": "2026-12-10T00:00:00Z",
+    "added_at": "2026-12-11T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/361e2de483d07cc468862547.md",
+    "automated": true
   }
 ]

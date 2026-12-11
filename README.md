@@ -6,12 +6,13 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**132 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**133 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-10 · NVIDIA** — [Develop NVIDIA OptiX Applications Faster with MockOptix](articles/2026-12/aef799911ce974c41e4730b6.md)
 - **2026-12-10 · n8n** — [Build vs. Buy: An AI Agent Infrastructure Decision Guide](articles/2026-12/abdeea21faf8d450d97d842a.md)
 - **2026-12-10 · OpenAI** — [Investing in San Francisco](articles/2026-12/41662e5aecd5b067d63cb06e.md)
 - **2026-12-10 · Google Developers** — [Declare AI agent workloads once and run them from your laptop to Kubernetes with AX](articles/2026-12/c862b2eec944c0fb8ba97940.md)
+- **2026-12-10 · Hugging Face** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](articles/2026-12/361e2de483d07cc468862547.md)
 - **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 - **2026-12-09 · Hugging Face** — [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](articles/2026-12/43db9794c5546acd7bc55447.md)
 - **2026-12-09 · OpenAI** — [How Mazda and OpenAI are rethinking automotive design with Astra](articles/2026-12/8e6b1c07d0ac437b58100fde.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-02 · n8n** — [AI Agent Lifecycle Management for Production Workflows](articles/2026-12/e30374b655b5d88cc58471cc.md)
 - **2026-12-02 · n8n** — [Skills over MCP support in n8n](articles/2026-12/426b2ea044c20ce176c8f988.md)
 - **2026-12-02 · Hugging Face** — [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](articles/2026-12/b63be8ae138dbd99f726b2ad.md)
-- **2026-12-02 · NVIDIA** — [Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX](articles/2026-12/c304407594bd76da7368ceae.md)
 
 <!-- articles:end -->
 
