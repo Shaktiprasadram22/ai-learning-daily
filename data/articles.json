@@ -2033,5 +2033,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/cfa0ae296747d5718ef96563.md",
     "automated": true
+  },
+  {
+    "id": "068ef4cd437ea4c639cc2ebb",
+    "title": "13 Personal AI Agents Compared: Which One Works Best for You?",
+    "url": "https://blog.n8n.io/personal-ai-agents",
+    "source": "n8n",
+    "published_at": "2026-12-11T18:59:03Z",
+    "added_at": "2026-12-12T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Compare 13 personal AI agents by how far they act on their own, where your data lives, and how transparent they are about every step …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/068ef4cd437ea4c639cc2ebb.md",
+    "automated": true
   }
 ]
