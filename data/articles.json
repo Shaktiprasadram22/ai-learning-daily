@@ -2018,5 +2018,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/361e2de483d07cc468862547.md",
     "automated": true
+  },
+  {
+    "id": "cfa0ae296747d5718ef96563",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+    "source": "NVIDIA",
+    "published_at": "2026-12-11T22:35:56Z",
+    "added_at": "2026-12-12T04:31:09Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/cfa0ae296747d5718ef96563.md",
+    "automated": true
   }
 ]

@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**133 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**134 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 - **2026-12-10 · NVIDIA** — [Develop NVIDIA OptiX Applications Faster with MockOptix](articles/2026-12/aef799911ce974c41e4730b6.md)
 - **2026-12-10 · n8n** — [Build vs. Buy: An AI Agent Infrastructure Decision Guide](articles/2026-12/abdeea21faf8d450d97d842a.md)
 - **2026-12-10 · OpenAI** — [Investing in San Francisco](articles/2026-12/41662e5aecd5b067d63cb06e.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-02 · OpenAI** — [The demand for frontier intelligence](articles/2026-12/b29cd02dde08de0185ebe863.md)
 - **2026-12-02 · n8n** — [AI Agent Lifecycle Management for Production Workflows](articles/2026-12/e30374b655b5d88cc58471cc.md)
 - **2026-12-02 · n8n** — [Skills over MCP support in n8n](articles/2026-12/426b2ea044c20ce176c8f988.md)
-- **2026-12-02 · Hugging Face** — [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](articles/2026-12/b63be8ae138dbd99f726b2ad.md)
 
 <!-- articles:end -->
 
