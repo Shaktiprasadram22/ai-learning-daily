@@ -6,10 +6,11 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**135 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**136 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 - **2026-12-11 · n8n** — [13 Personal AI Agents Compared: Which One Works Best for You?](articles/2026-12/068ef4cd437ea4c639cc2ebb.md)
+- **2026-12-11 · Cloudflare** — [Open-sourcing Infire: Lessons from building an inference engine in Rust](articles/2026-12/a31a550b7fe080ecacde19b0.md)
 - **2026-12-10 · NVIDIA** — [Develop NVIDIA OptiX Applications Faster with MockOptix](articles/2026-12/aef799911ce974c41e4730b6.md)
 - **2026-12-10 · n8n** — [Build vs. Buy: An AI Agent Infrastructure Decision Guide](articles/2026-12/abdeea21faf8d450d97d842a.md)
 - **2026-12-10 · OpenAI** — [Investing in San Francisco](articles/2026-12/41662e5aecd5b067d63cb06e.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-03 · Google AI** — [3 Gemini holiday trends — and prompts to try](articles/2026-12/f72d1d409366001528230d61.md)
 - **2026-12-03 · Google Developers** — [Bringing Google Antigravity to Your Eclipse IDE!](articles/2026-12/94a5ae381b61849800d72d65.md)
 - **2026-12-02 · OpenAI** — [The demand for frontier intelligence](articles/2026-12/b29cd02dde08de0185ebe863.md)
-- **2026-12-02 · n8n** — [AI Agent Lifecycle Management for Production Workflows](articles/2026-12/e30374b655b5d88cc58471cc.md)
 
 <!-- articles:end -->
 
