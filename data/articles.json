@@ -2154,5 +2154,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/062ab09e0119b326dbd6b47a.md",
     "automated": true
+  },
+  {
+    "id": "8bf2782638f82ba717972f56",
+    "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+    "url": "https://blog.n8n.io/agent-channels",
+    "source": "n8n",
+    "published_at": "2026-12-14T09:27:59Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/8bf2782638f82ba717972f56.md",
+    "automated": true
   }
 ]
