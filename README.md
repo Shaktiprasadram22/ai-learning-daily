@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**144 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**145 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
 - **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
@@ -16,6 +16,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-14 · OpenAI** — [Preserving human understanding in the age of superintelligence](articles/2026-12/062ab09e0119b326dbd6b47a.md)
 - **2026-12-14 · n8n** — [New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps](articles/2026-12/8bf2782638f82ba717972f56.md)
 - **2026-12-14 · Google Developers** — [Tuning evaluation metrics to your agent's domain](articles/2026-12/e7fba960c51a21952a1e02ae.md)
+- **2026-12-14 · Google Developers** — [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](articles/2026-12/d38e120c4ddd0af98d9e77b7.md)
 - **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 - **2026-12-11 · n8n** — [13 Personal AI Agents Compared: Which One Works Best for You?](articles/2026-12/068ef4cd437ea4c639cc2ebb.md)
 - **2026-12-11 · Cloudflare** — [Open-sourcing Infire: Lessons from building an inference engine in Rust](articles/2026-12/a31a550b7fe080ecacde19b0.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-08 · Google Developers** — [Bringing Health AI to the Edge with MedGemma 2](articles/2026-12/48d10538be47eb56d0dac37c.md)
 - **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 - **2026-12-07 · n8n** — [Skill Sync in n8n](articles/2026-12/05b781c3a5702fa46acfa41b.md)
-- **2026-12-07 · Google AI** — [Join Google and Kaggle’s new AI Evaluation Intensive](articles/2026-12/cc0676b033594f75df681dc0.md)
 
 <!-- articles:end -->
 

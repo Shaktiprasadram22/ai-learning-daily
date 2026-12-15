@@ -2184,5 +2184,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/e7fba960c51a21952a1e02ae.md",
     "automated": true
+  },
+  {
+    "id": "d38e120c4ddd0af98d9e77b7",
+    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog",
+    "source": "Google Developers",
+    "published_at": "2026-12-14T00:00:00Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/d38e120c4ddd0af98d9e77b7.md",
+    "automated": true
   }
 ]
