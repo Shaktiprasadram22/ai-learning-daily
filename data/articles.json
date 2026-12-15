@@ -2139,5 +2139,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/24961a888aaff2edb6a01dcc.md",
     "automated": true
+  },
+  {
+    "id": "062ab09e0119b326dbd6b47a",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "published_at": "2026-12-14T12:00:00Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/062ab09e0119b326dbd6b47a.md",
+    "automated": true
   }
 ]
