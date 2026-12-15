@@ -2064,5 +2064,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/a31a550b7fe080ecacde19b0.md",
     "automated": true
+  },
+  {
+    "id": "227cc7531f91ba329ec0cb52",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "published_at": "2026-12-14T21:49:44Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/227cc7531f91ba329ec0cb52.md",
+    "automated": true
   }
 ]
