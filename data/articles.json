@@ -2109,5 +2109,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/c9a6d2ed2a6eb64e1e335fc1.md",
     "automated": true
+  },
+  {
+    "id": "1bbfacbf7e00fdfc8d140d18",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+    "source": "NVIDIA",
+    "published_at": "2026-12-14T17:00:00Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/1bbfacbf7e00fdfc8d140d18.md",
+    "automated": true
   }
 ]

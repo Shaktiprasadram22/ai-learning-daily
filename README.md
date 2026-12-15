@@ -6,11 +6,12 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**139 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**140 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
 - **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
 - **2026-12-14 · NVIDIA** — [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](articles/2026-12/c9a6d2ed2a6eb64e1e335fc1.md)
+- **2026-12-14 · NVIDIA** — [NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](articles/2026-12/1bbfacbf7e00fdfc8d140d18.md)
 - **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 - **2026-12-11 · n8n** — [13 Personal AI Agents Compared: Which One Works Best for You?](articles/2026-12/068ef4cd437ea4c639cc2ebb.md)
 - **2026-12-11 · Cloudflare** — [Open-sourcing Infire: Lessons from building an inference engine in Rust](articles/2026-12/a31a550b7fe080ecacde19b0.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-04 · NVIDIA** — [How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](articles/2026-12/173dc41b4f6961ff07ddb7d3.md)
 - **2026-12-04 · NVIDIA** — [Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](articles/2026-12/d468bc9f4b51526f7b6b64a2.md)
 - **2026-12-03 · n8n** — [LLM Evaluation: What To Measure, How To Score, and When To Automate](articles/2026-12/1375a96c7e00f04f50321f2a.md)
-- **2026-12-03 · Google AI** — [Introducing mid-conversation instructions in the Gemini API](articles/2026-12/4346a676d698d15a2edc9f10.md)
 
 <!-- articles:end -->
 
