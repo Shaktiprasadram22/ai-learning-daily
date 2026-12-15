@@ -2124,5 +2124,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/1bbfacbf7e00fdfc8d140d18.md",
     "automated": true
+  },
+  {
+    "id": "24961a888aaff2edb6a01dcc",
+    "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+    "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
+    "source": "n8n",
+    "published_at": "2026-12-14T15:51:11Z",
+    "added_at": "2026-12-15T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/24961a888aaff2edb6a01dcc.md",
+    "automated": true
   }
 ]
