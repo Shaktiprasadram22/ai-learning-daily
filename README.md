@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**146 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**147 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
 - **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
 - **2026-12-14 · NVIDIA** — [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](articles/2026-12/c9a6d2ed2a6eb64e1e335fc1.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-08 · n8n** — [What 1.7million builders taught us about automation at work in 2026](articles/2026-12/7d34a2c48b868a0557357ce5.md)
 - **2026-12-08 · Google Developers** — [Securing machine-to-machine access to Gemini Enterprise agents](articles/2026-12/dfe129b34b8ed9667f20ed41.md)
 - **2026-12-08 · Google Developers** — [Bringing Health AI to the Edge with MedGemma 2](articles/2026-12/48d10538be47eb56d0dac37c.md)
-- **2026-12-07 · n8n** — [Easy today, costly tomorrow. The risk in how you’re using AI agents.](articles/2026-12/563e27059d7b61e72dad13c9.md)
 
 <!-- articles:end -->
 

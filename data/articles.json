@@ -2214,5 +2214,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/cf43bdf1328935a67eb62f09.md",
     "automated": true
+  },
+  {
+    "id": "1387a4c88d62c13f07bf4432",
+    "title": "Workflows in your skills",
+    "url": "https://blog.n8n.io/workflows-in-your-skills",
+    "source": "n8n",
+    "published_at": "2026-12-15T18:58:29Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "If you've ever given an agent a skill, you'll know how this goes. The skill says \"always look the order up before you reply\", and …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/1387a4c88d62c13f07bf4432.md",
+    "automated": true
   }
 ]
