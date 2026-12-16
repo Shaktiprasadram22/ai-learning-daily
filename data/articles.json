@@ -2244,5 +2244,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/a1bd67d3452098ef5127f855.md",
     "automated": true
+  },
+  {
+    "id": "4e15380ee7ce05b52ce0f9e5",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "published_at": "2026-12-15T18:00:00Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "cost"
+    ],
+    "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
+    "path": "articles/2026-12/4e15380ee7ce05b52ce0f9e5.md",
+    "automated": true
   }
 ]
