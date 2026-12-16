@@ -2259,5 +2259,20 @@
     "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
     "path": "articles/2026-12/4e15380ee7ce05b52ce0f9e5.md",
     "automated": true
+  },
+  {
+    "id": "a97f5886210b87424268ae4c",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "source": "Google AI",
+    "published_at": "2026-12-15T17:30:00Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/a97f5886210b87424268ae4c.md",
+    "automated": true
   }
 ]
