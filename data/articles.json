@@ -2305,5 +2305,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/297804c941d40c1c012f72d7.md",
     "automated": true
+  },
+  {
+    "id": "18c39a40291df888b1ab8274",
+    "title": "Google AI Studio: Publish more, see your data, track usage",
+    "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
+    "source": "Google Developers",
+    "published_at": "2026-12-15T00:00:00Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "cost"
+    ],
+    "excerpt": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with …",
+    "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
+    "path": "articles/2026-12/18c39a40291df888b1ab8274.md",
+    "automated": true
   }
 ]
