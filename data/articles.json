@@ -2289,5 +2289,21 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/aaad0062b6c5af23aa951960.md",
     "automated": true
+  },
+  {
+    "id": "297804c941d40c1c012f72d7",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI",
+    "published_at": "2026-12-15T06:00:00Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "build",
+      "latency"
+    ],
+    "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for …",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/297804c941d40c1c012f72d7.md",
+    "automated": true
   }
 ]

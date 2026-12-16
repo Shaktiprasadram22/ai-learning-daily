@@ -6,13 +6,14 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**151 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**152 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
 - **2026-12-15 · Google AI** — [A more helpful creative agent in Google Flow](articles/2026-12/a1bd67d3452098ef5127f855.md)
 - **2026-12-15 · OpenAI** — [The judgement bubble](articles/2026-12/4e15380ee7ce05b52ce0f9e5.md)
 - **2026-12-15 · Google AI** — [How Gemini 4 is helping scientists accelerate their research](articles/2026-12/a97f5886210b87424268ae4c.md)
 - **2026-12-15 · NVIDIA** — [NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](articles/2026-12/aaad0062b6c5af23aa951960.md)
+- **2026-12-15 · OpenAI** — [AI use is accelerating. So is the gap between companies.](articles/2026-12/297804c941d40c1c012f72d7.md)
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
 - **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
 - **2026-12-14 · NVIDIA** — [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](articles/2026-12/c9a6d2ed2a6eb64e1e335fc1.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-09 · Hugging Face** — [Can Your Agent's Memory Find the Answer? Introducing recall-eval](articles/2026-12/39b148bd8d8c41677030d35e.md)
 - **2026-12-09 · Google Developers** — [Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM](articles/2026-12/11485689ae88f293b4488183.md)
 - **2026-12-08 · Hugging Face** — [SPECTER3: Embeddings for scientific search and patent retrieval](articles/2026-12/4816f202c85eefc0393d95a3.md)
-- **2026-12-08 · NVIDIA** — [Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](articles/2026-12/4be7f359805b1b5a3fd25897.md)
 
 <!-- articles:end -->
 
