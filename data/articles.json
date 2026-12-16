@@ -2229,5 +2229,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/1387a4c88d62c13f07bf4432.md",
     "automated": true
+  },
+  {
+    "id": "a1bd67d3452098ef5127f855",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "source": "Google AI",
+    "published_at": "2026-12-15T18:00:00Z",
+    "added_at": "2026-12-16T04:31:07Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/a1bd67d3452098ef5127f855.md",
+    "automated": true
   }
 ]
