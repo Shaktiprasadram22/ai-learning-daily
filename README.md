@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**153 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**154 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 - **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
 - **2026-12-15 · Google AI** — [A more helpful creative agent in Google Flow](articles/2026-12/a1bd67d3452098ef5127f855.md)
 - **2026-12-15 · OpenAI** — [The judgement bubble](articles/2026-12/4e15380ee7ce05b52ce0f9e5.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-09 · Hugging Face** — [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](articles/2026-12/43db9794c5546acd7bc55447.md)
 - **2026-12-09 · OpenAI** — [How Mazda and OpenAI are rethinking automotive design with Astra](articles/2026-12/8e6b1c07d0ac437b58100fde.md)
 - **2026-12-09 · Hugging Face** — [Can Your Agent's Memory Find the Answer? Introducing recall-eval](articles/2026-12/39b148bd8d8c41677030d35e.md)
-- **2026-12-09 · Google Developers** — [Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM](articles/2026-12/11485689ae88f293b4488183.md)
 
 <!-- articles:end -->
 

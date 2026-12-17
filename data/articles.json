@@ -2320,5 +2320,20 @@
     "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
     "path": "articles/2026-12/18c39a40291df888b1ab8274.md",
     "automated": true
+  },
+  {
+    "id": "b1d1beb3ba17b0076063ea6b",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+    "source": "NVIDIA",
+    "published_at": "2026-12-16T17:00:00Z",
+    "added_at": "2026-12-17T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/b1d1beb3ba17b0076063ea6b.md",
+    "automated": true
   }
 ]
