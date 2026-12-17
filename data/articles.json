@@ -2335,5 +2335,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/b1d1beb3ba17b0076063ea6b.md",
     "automated": true
+  },
+  {
+    "id": "b9e09e746230010f2793a560",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI",
+    "published_at": "2026-12-16T00:00:00Z",
+    "added_at": "2026-12-17T04:31:11Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/b9e09e746230010f2793a560.md",
+    "automated": true
   }
 ]
