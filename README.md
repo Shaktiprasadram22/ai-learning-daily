@@ -6,10 +6,11 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**155 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**156 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 - **2026-12-16 · OpenAI** — [How Deutsche Telekom turns conversation into connection](articles/2026-12/b9e09e746230010f2793a560.md)
+- **2026-12-16 · Google Developers** — [Evaluating sandbox agents with Harbor on Gemini platform](articles/2026-12/8fe119aeb1af0a9310fbcfd9.md)
 - **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
 - **2026-12-15 · Google AI** — [A more helpful creative agent in Google Flow](articles/2026-12/a1bd67d3452098ef5127f855.md)
 - **2026-12-15 · OpenAI** — [The judgement bubble](articles/2026-12/4e15380ee7ce05b52ce0f9e5.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-10 · Hugging Face** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](articles/2026-12/361e2de483d07cc468862547.md)
 - **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 - **2026-12-09 · Hugging Face** — [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](articles/2026-12/43db9794c5546acd7bc55447.md)
-- **2026-12-09 · OpenAI** — [How Mazda and OpenAI are rethinking automotive design with Astra](articles/2026-12/8e6b1c07d0ac437b58100fde.md)
 
 <!-- articles:end -->
 
