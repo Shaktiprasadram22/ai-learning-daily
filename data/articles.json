@@ -2365,5 +2365,21 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/8fe119aeb1af0a9310fbcfd9.md",
     "automated": true
+  },
+  {
+    "id": "62c30b8b5ebb0045ec396bd3",
+    "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+    "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
+    "source": "Google Developers",
+    "published_at": "2026-12-16T00:00:00Z",
+    "added_at": "2026-12-17T04:31:11Z",
+    "topics": [
+      "build",
+      "cost"
+    ],
+    "excerpt": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode …",
+    "practice": "Try routing simple requests to a smaller model; compare total cost and failed-answer rates.",
+    "path": "articles/2026-12/62c30b8b5ebb0045ec396bd3.md",
+    "automated": true
   }
 ]
