@@ -6,13 +6,14 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**162 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**163 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-17 · NVIDIA** — [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](articles/2026-12/23899f6c7072b831ee13f8d0.md)
 - **2026-12-17 · NVIDIA** — [Ground Agents in Business Context with NVIDIA Auto-Ontology](articles/2026-12/f21df165205341590815bf38.md)
 - **2026-12-17 · NVIDIA** — [Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX](articles/2026-12/8483b1efd9a4276fadd11b33.md)
 - **2026-12-17 · NVIDIA** — [Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay](articles/2026-12/046fc6aa7fd4d727db82b9aa.md)
+- **2026-12-17 · n8n** — [In 2026, partners chose n8n as the AI orchestration layer](articles/2026-12/982915bbe34cb42be0af6ade.md)
 - **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 - **2026-12-16 · OpenAI** — [How Deutsche Telekom turns conversation into connection](articles/2026-12/b9e09e746230010f2793a560.md)
 - **2026-12-16 · Google Developers** — [Evaluating sandbox agents with Harbor on Gemini platform](articles/2026-12/8fe119aeb1af0a9310fbcfd9.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 - **2026-12-11 · n8n** — [13 Personal AI Agents Compared: Which One Works Best for You?](articles/2026-12/068ef4cd437ea4c639cc2ebb.md)
 - **2026-12-11 · Cloudflare** — [Open-sourcing Infire: Lessons from building an inference engine in Rust](articles/2026-12/a31a550b7fe080ecacde19b0.md)
-- **2026-12-10 · NVIDIA** — [Develop NVIDIA OptiX Applications Faster with MockOptix](articles/2026-12/aef799911ce974c41e4730b6.md)
 
 <!-- articles:end -->
 

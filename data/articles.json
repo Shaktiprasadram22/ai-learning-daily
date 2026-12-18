@@ -2456,5 +2456,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/046fc6aa7fd4d727db82b9aa.md",
     "automated": true
+  },
+  {
+    "id": "982915bbe34cb42be0af6ade",
+    "title": "In 2026, partners chose n8n as the AI orchestration layer",
+    "url": "https://blog.n8n.io/partner-ecosystem-2026",
+    "source": "n8n",
+    "published_at": "2026-12-17T14:14:07Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Enterprises don't adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/982915bbe34cb42be0af6ade.md",
+    "automated": true
   }
 ]
