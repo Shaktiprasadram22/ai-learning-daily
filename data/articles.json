@@ -2516,5 +2516,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/995fb32450b59999efcb1b63.md",
     "automated": true
+  },
+  {
+    "id": "124766f0cd35ff0eda68d30b",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
+    "source": "Google Developers",
+    "published_at": "2026-12-17T00:00:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available …",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/124766f0cd35ff0eda68d30b.md",
+    "automated": true
   }
 ]
