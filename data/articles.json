@@ -2486,5 +2486,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/1bf29f304474b3e9c31a1db3.md",
     "automated": true
+  },
+  {
+    "id": "cd3bb5caa68853419a71adf7",
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
+    "source": "Google Developers",
+    "published_at": "2026-12-17T00:00:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/cd3bb5caa68853419a71adf7.md",
+    "automated": true
   }
 ]
