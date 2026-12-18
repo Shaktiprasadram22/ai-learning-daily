@@ -2396,5 +2396,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/2a314de7e8671607f3d5be0a.md",
     "automated": true
+  },
+  {
+    "id": "23899f6c7072b831ee13f8d0",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+    "source": "NVIDIA",
+    "published_at": "2026-12-17T18:00:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/23899f6c7072b831ee13f8d0.md",
+    "automated": true
   }
 ]
