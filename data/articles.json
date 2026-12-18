@@ -2426,5 +2426,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/f21df165205341590815bf38.md",
     "automated": true
+  },
+  {
+    "id": "8483b1efd9a4276fadd11b33",
+    "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+    "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+    "source": "NVIDIA",
+    "published_at": "2026-12-17T16:00:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/8483b1efd9a4276fadd11b33.md",
+    "automated": true
   }
 ]
