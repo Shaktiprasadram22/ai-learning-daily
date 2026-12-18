@@ -2501,5 +2501,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/cd3bb5caa68853419a71adf7.md",
     "automated": true
+  },
+  {
+    "id": "995fb32450b59999efcb1b63",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "published_at": "2026-12-17T00:00:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/995fb32450b59999efcb1b63.md",
+    "automated": true
   }
 ]

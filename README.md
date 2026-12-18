@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**165 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**166 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-17 · NVIDIA** — [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](articles/2026-12/23899f6c7072b831ee13f8d0.md)
@@ -16,6 +16,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-17 · n8n** — [In 2026, partners chose n8n as the AI orchestration layer](articles/2026-12/982915bbe34cb42be0af6ade.md)
 - **2026-12-17 · n8n** — [How we built an AI SDR that aligns with our company values](articles/2026-12/1bf29f304474b3e9c31a1db3.md)
 - **2026-12-17 · Google Developers** — [Beyond the chat window: Calling Gemini Enterprise agents with A2A](articles/2026-12/cd3bb5caa68853419a71adf7.md)
+- **2026-12-17 · Hugging Face** — [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](articles/2026-12/995fb32450b59999efcb1b63.md)
 - **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 - **2026-12-16 · OpenAI** — [How Deutsche Telekom turns conversation into connection](articles/2026-12/b9e09e746230010f2793a560.md)
 - **2026-12-16 · Google Developers** — [Evaluating sandbox agents with Harbor on Gemini platform](articles/2026-12/8fe119aeb1af0a9310fbcfd9.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-14 · Google Developers** — [Tuning evaluation metrics to your agent's domain](articles/2026-12/e7fba960c51a21952a1e02ae.md)
 - **2026-12-14 · Google Developers** — [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](articles/2026-12/d38e120c4ddd0af98d9e77b7.md)
 - **2026-12-14 · OpenAI** — [Ollive AI keeps agents in check with the Decisions API and Codex](articles/2026-12/cf43bdf1328935a67eb62f09.md)
-- **2026-12-11 · NVIDIA** — [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](articles/2026-12/cfa0ae296747d5718ef96563.md)
 
 <!-- articles:end -->
 
