@@ -2471,5 +2471,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/982915bbe34cb42be0af6ade.md",
     "automated": true
+  },
+  {
+    "id": "1bf29f304474b3e9c31a1db3",
+    "title": "How we built an AI SDR that aligns with our company values",
+    "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values",
+    "source": "n8n",
+    "published_at": "2026-12-17T08:18:00Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/1bf29f304474b3e9c31a1db3.md",
+    "automated": true
   }
 ]
