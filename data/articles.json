@@ -2381,5 +2381,20 @@
     "practice": "Try routing simple requests to a smaller model; compare total cost and failed-answer rates.",
     "path": "articles/2026-12/62c30b8b5ebb0045ec396bd3.md",
     "automated": true
+  },
+  {
+    "id": "2a314de7e8671607f3d5be0a",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "published_at": "2026-12-17T22:51:03Z",
+    "added_at": "2026-12-18T04:31:08Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/2a314de7e8671607f3d5be0a.md",
+    "automated": true
   }
 ]

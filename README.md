@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**157 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**158 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 - **2026-12-16 · OpenAI** — [How Deutsche Telekom turns conversation into connection](articles/2026-12/b9e09e746230010f2793a560.md)
 - **2026-12-16 · Google Developers** — [Evaluating sandbox agents with Harbor on Gemini platform](articles/2026-12/8fe119aeb1af0a9310fbcfd9.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-10 · OpenAI** — [Investing in San Francisco](articles/2026-12/41662e5aecd5b067d63cb06e.md)
 - **2026-12-10 · Google Developers** — [Declare AI agent workloads once and run them from your laptop to Kubernetes with AX](articles/2026-12/c862b2eec944c0fb8ba97940.md)
 - **2026-12-10 · Hugging Face** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](articles/2026-12/361e2de483d07cc468862547.md)
-- **2026-12-09 · Google AI** — [Try your Google AI Ultra plan in eligible coding agents](articles/2026-12/e472e806ce2378d49626034f.md)
 
 <!-- articles:end -->
 
