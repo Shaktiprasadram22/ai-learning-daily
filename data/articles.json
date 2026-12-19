@@ -2531,5 +2531,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/124766f0cd35ff0eda68d30b.md",
     "automated": true
+  },
+  {
+    "id": "01e93580bc305207fd6e8c10",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+    "source": "NVIDIA",
+    "published_at": "2026-12-18T17:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users …",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/01e93580bc305207fd6e8c10.md",
+    "automated": true
   }
 ]

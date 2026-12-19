@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**167 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**168 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-18 · NVIDIA** — [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12/01e93580bc305207fd6e8c10.md)
 - **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-17 · NVIDIA** — [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](articles/2026-12/23899f6c7072b831ee13f8d0.md)
 - **2026-12-17 · NVIDIA** — [Ground Agents in Business Context with NVIDIA Auto-Ontology](articles/2026-12/f21df165205341590815bf38.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-14 · OpenAI** — [Preserving human understanding in the age of superintelligence](articles/2026-12/062ab09e0119b326dbd6b47a.md)
 - **2026-12-14 · n8n** — [New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps](articles/2026-12/8bf2782638f82ba717972f56.md)
 - **2026-12-14 · Google Developers** — [Tuning evaluation metrics to your agent's domain](articles/2026-12/e7fba960c51a21952a1e02ae.md)
-- **2026-12-14 · Google Developers** — [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](articles/2026-12/d38e120c4ddd0af98d9e77b7.md)
 
 <!-- articles:end -->
 
