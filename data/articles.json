@@ -2576,5 +2576,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/4f3661a5955767928c8c801b.md",
     "automated": true
+  },
+  {
+    "id": "88f5bfc0a828ea1a25fbd3da",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI",
+    "published_at": "2026-12-18T11:30:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/88f5bfc0a828ea1a25fbd3da.md",
+    "automated": true
   }
 ]
