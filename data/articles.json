@@ -2561,5 +2561,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/06c53341c99c42535016068a.md",
     "automated": true
+  },
+  {
+    "id": "4f3661a5955767928c8c801b",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "source": "Google AI",
+    "published_at": "2026-12-18T16:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/4f3661a5955767928c8c801b.md",
+    "automated": true
   }
 ]
