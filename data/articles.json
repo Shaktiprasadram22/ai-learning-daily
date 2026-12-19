@@ -2622,5 +2622,21 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/80ef39dd700d8f47a9eca3a2.md",
     "automated": true
+  },
+  {
+    "id": "69748ed582278ac19b50f77d",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "published_at": "2026-12-18T00:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build",
+      "cost"
+    ],
+    "excerpt": "",
+    "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
+    "path": "articles/2026-12/69748ed582278ac19b50f77d.md",
+    "automated": true
   }
 ]
