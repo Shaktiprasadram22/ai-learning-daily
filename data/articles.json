@@ -2546,5 +2546,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/01e93580bc305207fd6e8c10.md",
     "automated": true
+  },
+  {
+    "id": "06c53341c99c42535016068a",
+    "title": "New in n8n Agents: Guardrails",
+    "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails",
+    "source": "n8n",
+    "published_at": "2026-12-18T16:04:34Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/06c53341c99c42535016068a.md",
+    "automated": true
   }
 ]
