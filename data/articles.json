@@ -2591,5 +2591,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/88f5bfc0a828ea1a25fbd3da.md",
     "automated": true
+  },
+  {
+    "id": "cafa28babd98a68fd2cb6f83",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI",
+    "published_at": "2026-12-18T00:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/cafa28babd98a68fd2cb6f83.md",
+    "automated": true
   }
 ]
