@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**174 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**175 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-18 · NVIDIA** — [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12/01e93580bc305207fd6e8c10.md)
 - **2026-12-18 · n8n** — [New in n8n Agents: Guardrails](articles/2026-12/06c53341c99c42535016068a.md)
@@ -15,6 +15,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-18 · OpenAI** — [Qodo reviews code 1.5x as fast with 50% fewer tokens](articles/2026-12/cafa28babd98a68fd2cb6f83.md)
 - **2026-12-18 · Google Developers** — [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps](articles/2026-12/80ef39dd700d8f47a9eca3a2.md)
 - **2026-12-18 · Hugging Face** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](articles/2026-12/69748ed582278ac19b50f77d.md)
+- **2026-12-18 · Google Developers** — [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](articles/2026-12/45990b87076caa503559c86b.md)
 - **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-17 · NVIDIA** — [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](articles/2026-12/23899f6c7072b831ee13f8d0.md)
 - **2026-12-17 · NVIDIA** — [Ground Agents in Business Context with NVIDIA Auto-Ontology](articles/2026-12/f21df165205341590815bf38.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-15 · OpenAI** — [AI use is accelerating. So is the gap between companies.](articles/2026-12/297804c941d40c1c012f72d7.md)
 - **2026-12-15 · Google Developers** — [Google AI Studio: Publish more, see your data, track usage](articles/2026-12/18c39a40291df888b1ab8274.md)
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
-- **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
 
 <!-- articles:end -->
 

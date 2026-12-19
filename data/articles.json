@@ -2638,5 +2638,20 @@
     "practice": "Measure cost per successful chatbot answer before and after trying this technique.",
     "path": "articles/2026-12/69748ed582278ac19b50f77d.md",
     "automated": true
+  },
+  {
+    "id": "45990b87076caa503559c86b",
+    "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+    "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
+    "source": "Google Developers",
+    "published_at": "2026-12-18T00:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/45990b87076caa503559c86b.md",
+    "automated": true
   }
 ]
