@@ -2668,5 +2668,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/3a50ff8a2bd446723954f18a.md",
     "automated": true
+  },
+  {
+    "id": "30bc467cf00aa22895aa281c",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI",
+    "published_at": "2026-12-18T00:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "latency"
+    ],
+    "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance …",
+    "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
+    "path": "articles/2026-12/30bc467cf00aa22895aa281c.md",
+    "automated": true
   }
 ]
