@@ -2653,5 +2653,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/45990b87076caa503559c86b.md",
     "automated": true
+  },
+  {
+    "id": "3a50ff8a2bd446723954f18a",
+    "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
+    "source": "Google Developers",
+    "published_at": "2026-12-18T00:00:00Z",
+    "added_at": "2026-12-19T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/3a50ff8a2bd446723954f18a.md",
+    "automated": true
   }
 ]
