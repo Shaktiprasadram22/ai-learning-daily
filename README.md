@@ -6,13 +6,14 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**172 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**173 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-18 · NVIDIA** — [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12/01e93580bc305207fd6e8c10.md)
 - **2026-12-18 · n8n** — [New in n8n Agents: Guardrails](articles/2026-12/06c53341c99c42535016068a.md)
 - **2026-12-18 · Google AI** — [Google’s 2026 year in review: Research breakthroughs for the agentic era](articles/2026-12/4f3661a5955767928c8c801b.md)
 - **2026-12-18 · OpenAI** — [Staying in the loop: Measuring human oversight of agent-mediated AI research](articles/2026-12/88f5bfc0a828ea1a25fbd3da.md)
 - **2026-12-18 · OpenAI** — [Qodo reviews code 1.5x as fast with 50% fewer tokens](articles/2026-12/cafa28babd98a68fd2cb6f83.md)
+- **2026-12-18 · Google Developers** — [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps](articles/2026-12/80ef39dd700d8f47a9eca3a2.md)
 - **2026-12-17 · Hugging Face** — [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](articles/2026-12/2a314de7e8671607f3d5be0a.md)
 - **2026-12-17 · NVIDIA** — [Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch](articles/2026-12/23899f6c7072b831ee13f8d0.md)
 - **2026-12-17 · NVIDIA** — [Ground Agents in Business Context with NVIDIA Auto-Ontology](articles/2026-12/f21df165205341590815bf38.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-14 · Hugging Face** — [Programmatic Inference: Compiling Requests into Self-Verifying Programs](articles/2026-12/227cc7531f91ba329ec0cb52.md)
 - **2026-12-14 · OpenAI** — [Is insurance the answer?](articles/2026-12/07658956d3a447949aaa42a8.md)
 - **2026-12-14 · NVIDIA** — [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](articles/2026-12/c9a6d2ed2a6eb64e1e335fc1.md)
-- **2026-12-14 · NVIDIA** — [NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](articles/2026-12/1bbfacbf7e00fdfc8d140d18.md)
 
 <!-- articles:end -->
 
