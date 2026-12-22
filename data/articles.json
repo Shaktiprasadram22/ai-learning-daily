@@ -2728,5 +2728,20 @@
     "practice": "Benchmark this technique on the same prompts; compare first-token and total response time.",
     "path": "articles/2026-12/446ffdd3202a17c57ae8693b.md",
     "automated": true
+  },
+  {
+    "id": "d5c868885dc14c02133856d6",
+    "title": "Using decision models with A2UI",
+    "url": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+    "source": "Google Developers",
+    "published_at": "2026-12-21T00:00:00Z",
+    "added_at": "2026-12-22T04:31:11Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/d5c868885dc14c02133856d6.md",
+    "automated": true
   }
 ]
