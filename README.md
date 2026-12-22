@@ -6,10 +6,11 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**179 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**180 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-21 · Hugging Face** — [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](articles/2026-12/52890464b930b8e67fe19c59.md)
 - **2026-12-21 · Google AI** — [70 of our most helpful tips and prompts of 2026](articles/2026-12/f4ae65540302e79dac62dbcb.md)
+- **2026-12-21 · OpenAI** — [GPT-Ada helps physicists make progress on decades-old problems](articles/2026-12/446ffdd3202a17c57ae8693b.md)
 - **2026-12-18 · NVIDIA** — [Run Any Inference Engine in Its Own Container with a More Modular Dynamo](articles/2026-12/01e93580bc305207fd6e8c10.md)
 - **2026-12-18 · n8n** — [New in n8n Agents: Guardrails](articles/2026-12/06c53341c99c42535016068a.md)
 - **2026-12-18 · Google AI** — [Google’s 2026 year in review: Research breakthroughs for the agentic era](articles/2026-12/4f3661a5955767928c8c801b.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
 - **2026-12-15 · Google AI** — [A more helpful creative agent in Google Flow](articles/2026-12/a1bd67d3452098ef5127f855.md)
 - **2026-12-15 · OpenAI** — [The judgement bubble](articles/2026-12/4e15380ee7ce05b52ce0f9e5.md)
-- **2026-12-15 · Google AI** — [How Gemini 4 is helping scientists accelerate their research](articles/2026-12/a97f5886210b87424268ae4c.md)
 
 <!-- articles:end -->
 
