@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**181 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**182 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-22 · Cloudflare** — [Introducing Autonomous WAF: The attack is in the pattern](articles/2026-12/d3de2dde974b082de023cfb8.md)
 - **2026-12-21 · Hugging Face** — [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](articles/2026-12/52890464b930b8e67fe19c59.md)
 - **2026-12-21 · Google AI** — [70 of our most helpful tips and prompts of 2026](articles/2026-12/f4ae65540302e79dac62dbcb.md)
 - **2026-12-21 · OpenAI** — [GPT-Ada helps physicists make progress on decades-old problems](articles/2026-12/446ffdd3202a17c57ae8693b.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-16 · Google Developers** — [Evaluating sandbox agents with Harbor on Gemini platform](articles/2026-12/8fe119aeb1af0a9310fbcfd9.md)
 - **2026-12-16 · Google Developers** — [Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](articles/2026-12/62c30b8b5ebb0045ec396bd3.md)
 - **2026-12-15 · n8n** — [Workflows in your skills](articles/2026-12/1387a4c88d62c13f07bf4432.md)
-- **2026-12-15 · Google AI** — [A more helpful creative agent in Google Flow](articles/2026-12/a1bd67d3452098ef5127f855.md)
 
 <!-- articles:end -->
 

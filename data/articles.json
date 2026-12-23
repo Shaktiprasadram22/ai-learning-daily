@@ -2743,5 +2743,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/d5c868885dc14c02133856d6.md",
     "automated": true
+  },
+  {
+    "id": "d3de2dde974b082de023cfb8",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "url": "https://blog.cloudflare.com/autonomous-waf",
+    "source": "Cloudflare",
+    "published_at": "2026-12-22T20:50:57Z",
+    "added_at": "2026-12-23T04:31:12Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/d3de2dde974b082de023cfb8.md",
+    "automated": true
   }
 ]
