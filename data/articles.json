@@ -2803,5 +2803,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/bcb138e2775990be69911346.md",
     "automated": true
+  },
+  {
+    "id": "039e875e65cd9b2e22fbe58d",
+    "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+    "source": "Google Developers",
+    "published_at": "2026-12-22T00:00:00Z",
+    "added_at": "2026-12-23T04:31:12Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/039e875e65cd9b2e22fbe58d.md",
+    "automated": true
   }
 ]

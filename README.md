@@ -6,12 +6,13 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**185 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**186 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-22 · Cloudflare** — [Introducing Autonomous WAF: The attack is in the pattern](articles/2026-12/d3de2dde974b082de023cfb8.md)
 - **2026-12-22 · OpenAI** — [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](articles/2026-12/485b3725f878d0a2ea3e616c.md)
 - **2026-12-22 · Cloudflare** — [Lessons from the front lines: Defending against AI-powered cyber attacks](articles/2026-12/f956ba8ff4f6aa6c4372de80.md)
 - **2026-12-22 · OpenAI** — [An update on OpenAI’s approach to safety cases](articles/2026-12/bcb138e2775990be69911346.md)
+- **2026-12-22 · Google Developers** — [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](articles/2026-12/039e875e65cd9b2e22fbe58d.md)
 - **2026-12-21 · Hugging Face** — [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](articles/2026-12/52890464b930b8e67fe19c59.md)
 - **2026-12-21 · Google AI** — [70 of our most helpful tips and prompts of 2026](articles/2026-12/f4ae65540302e79dac62dbcb.md)
 - **2026-12-21 · OpenAI** — [GPT-Ada helps physicists make progress on decades-old problems](articles/2026-12/446ffdd3202a17c57ae8693b.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-17 · Hugging Face** — [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](articles/2026-12/995fb32450b59999efcb1b63.md)
 - **2026-12-17 · Google Developers** — [Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12/124766f0cd35ff0eda68d30b.md)
 - **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
-- **2026-12-16 · OpenAI** — [How Deutsche Telekom turns conversation into connection](articles/2026-12/b9e09e746230010f2793a560.md)
 
 <!-- articles:end -->
 
