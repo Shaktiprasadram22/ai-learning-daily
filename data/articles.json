@@ -2773,5 +2773,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/485b3725f878d0a2ea3e616c.md",
     "automated": true
+  },
+  {
+    "id": "f956ba8ff4f6aa6c4372de80",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+    "source": "Cloudflare",
+    "published_at": "2026-12-22T17:10:18Z",
+    "added_at": "2026-12-23T04:31:12Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/f956ba8ff4f6aa6c4372de80.md",
+    "automated": true
   }
 ]
