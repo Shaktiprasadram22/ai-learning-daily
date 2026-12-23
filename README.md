@@ -6,7 +6,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**186 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**187 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
 - **2026-12-22 · Cloudflare** — [Introducing Autonomous WAF: The attack is in the pattern](articles/2026-12/d3de2dde974b082de023cfb8.md)
 - **2026-12-22 · OpenAI** — [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](articles/2026-12/485b3725f878d0a2ea3e616c.md)
@@ -21,6 +21,7 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-18 · n8n** — [New in n8n Agents: Guardrails](articles/2026-12/06c53341c99c42535016068a.md)
 - **2026-12-18 · Google AI** — [Google’s 2026 year in review: Research breakthroughs for the agentic era](articles/2026-12/4f3661a5955767928c8c801b.md)
 - **2026-12-18 · OpenAI** — [Staying in the loop: Measuring human oversight of agent-mediated AI research](articles/2026-12/88f5bfc0a828ea1a25fbd3da.md)
+- **2026-12-18 · n8n** — [How to Maintain an Open Source GitHub Project with n8n](articles/2026-12/0fcf4542913da192d1a0263c.md)
 - **2026-12-18 · OpenAI** — [Qodo reviews code 1.5x as fast with 50% fewer tokens](articles/2026-12/cafa28babd98a68fd2cb6f83.md)
 - **2026-12-18 · Google Developers** — [Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps](articles/2026-12/80ef39dd700d8f47a9eca3a2.md)
 - **2026-12-18 · Hugging Face** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](articles/2026-12/69748ed582278ac19b50f77d.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-17 · Google Developers** — [Beyond the chat window: Calling Gemini Enterprise agents with A2A](articles/2026-12/cd3bb5caa68853419a71adf7.md)
 - **2026-12-17 · Hugging Face** — [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](articles/2026-12/995fb32450b59999efcb1b63.md)
 - **2026-12-17 · Google Developers** — [Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12/124766f0cd35ff0eda68d30b.md)
-- **2026-12-16 · NVIDIA** — [Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills](articles/2026-12/b1d1beb3ba17b0076063ea6b.md)
 
 <!-- articles:end -->
 

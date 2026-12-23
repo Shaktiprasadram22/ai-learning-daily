@@ -2818,5 +2818,20 @@
     "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
     "path": "articles/2026-12/039e875e65cd9b2e22fbe58d.md",
     "automated": true
+  },
+  {
+    "id": "0fcf4542913da192d1a0263c",
+    "title": "How to Maintain an Open Source GitHub Project with n8n",
+    "url": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n",
+    "source": "n8n",
+    "published_at": "2026-12-18T10:00:00Z",
+    "added_at": "2026-12-23T04:31:12Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the …",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/0fcf4542913da192d1a0263c.md",
+    "automated": true
   }
 ]
