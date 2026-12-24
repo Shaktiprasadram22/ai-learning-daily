@@ -2849,5 +2849,20 @@
     "practice": "Try routing simple requests to a smaller model; compare total cost and failed-answer rates.",
     "path": "articles/2026-12/cc7e7e3933abac72a2bd9699.md",
     "automated": true
+  },
+  {
+    "id": "4fab33da78714cc20d4d123f",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "published_at": "2026-12-23T00:00:00Z",
+    "added_at": "2026-12-24T04:31:18Z",
+    "topics": [
+      "build"
+    ],
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "practice": "Try one idea from this guide in a small prototype and evaluate it on representative tasks.",
+    "path": "articles/2026-12/4fab33da78714cc20d4d123f.md",
+    "automated": true
   }
 ]
