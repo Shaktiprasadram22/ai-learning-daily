@@ -6,8 +6,9 @@ Each entry links to the original publisher, keeps its publication date, includes
 
 <!-- articles:start -->
 
-**187 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
+**188 reading entries** · Latest 30 below · [Full catalog](data/articles.json)
 
+- **2026-12-23 · Cloudflare** — [Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation](articles/2026-12/cc7e7e3933abac72a2bd9699.md)
 - **2026-12-22 · Cloudflare** — [Introducing Autonomous WAF: The attack is in the pattern](articles/2026-12/d3de2dde974b082de023cfb8.md)
 - **2026-12-22 · OpenAI** — [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](articles/2026-12/485b3725f878d0a2ea3e616c.md)
 - **2026-12-22 · Cloudflare** — [Lessons from the front lines: Defending against AI-powered cyber attacks](articles/2026-12/f956ba8ff4f6aa6c4372de80.md)
@@ -37,7 +38,6 @@ Each entry links to the original publisher, keeps its publication date, includes
 - **2026-12-17 · n8n** — [How we built an AI SDR that aligns with our company values](articles/2026-12/1bf29f304474b3e9c31a1db3.md)
 - **2026-12-17 · Google Developers** — [Beyond the chat window: Calling Gemini Enterprise agents with A2A](articles/2026-12/cd3bb5caa68853419a71adf7.md)
 - **2026-12-17 · Hugging Face** — [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](articles/2026-12/995fb32450b59999efcb1b63.md)
-- **2026-12-17 · Google Developers** — [Run Gemma 4 faster on desktop with new LiteRT accelerators](articles/2026-12/124766f0cd35ff0eda68d30b.md)
 
 <!-- articles:end -->
 
